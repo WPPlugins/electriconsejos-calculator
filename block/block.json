@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "electriconsejos/calculator",
+	"title": "Electric Car Calculator",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "Electric car vs gasoline savings calculator, with the official fuel price of your country.",
+	"keywords": [ "electric car", "ev", "gasoline", "fuel", "savings" ],
+	"textdomain": "electriconsejos-calculator",
+	"attributes": {
+		"edition": { "type": "string", "default": "" },
+		"model": { "type": "string", "default": "" },
+		"color": { "type": "string", "default": "" },
+		"credit": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js"
+}
